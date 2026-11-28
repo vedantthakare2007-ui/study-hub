@@ -1,0 +1,6 @@
+{
+  "name": "AI Student Assistant",
+  "description": "Study Smarter, Learn Faster. An AI-powered student learning platform with an AI Doubt Solver, Notes Generator, Quiz Generator, Smart Study Planner, and Progress Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
